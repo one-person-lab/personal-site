@@ -47,8 +47,8 @@ export const products = [
     desc: '知识 → 行动 → 成果 → 新资产。不是传统知识库，也不是 Todo 软件。',
     quote: '把知道的，做成自己的。',
     detail: '我知道什么 → 我想做什么 → 我正在做什么 → 我做成什么。',
-    href: '#',
-    icon: 'hammer', color: '#fff5b5', status: '开发中',
+    href: 'https://forge.buildhub.cn',
+    icon: 'hammer', color: '#fff5b5', status: '已上线',
   },
   {
     id: '004', name: '地球 Online', tag: '人生探索 APP',
