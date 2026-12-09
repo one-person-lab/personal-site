@@ -31,8 +31,8 @@ export const products = [
     desc: '选题 → 创作 → 发布 → 数据 → 优化 → 下一轮选题。不是单纯的 AI 写作工具，是帮个人创作者接管整个内容增长流程。',
     quote: '让每一次创作，都成为下一次增长。',
     detail: '生态的飞轮从这里转起来：内容带来用户与需求，流向下游每一个产品。',
-    href: '#',
-    icon: 'loop', color: '#ffb5e8', status: '开发中',
+    href: 'https://media.buildhub.cn',
+    icon: 'loop', color: '#ffb5e8', status: '已上线',
   },
   {
     id: '002', name: 'BuildHub', tag: '技能资产库',
@@ -48,7 +48,7 @@ export const products = [
     quote: '把知道的，做成自己的。',
     detail: '我知道什么 → 我想做什么 → 我正在做什么 → 我做成什么。',
     href: 'https://forge.buildhub.cn',
-    icon: 'hammer', color: '#fff5b5', status: '已上线',
+    icon: 'forge', color: '#fff5b5', status: '已上线',
   },
   {
     id: '004', name: '地球 Online', tag: '人生探索 APP',
