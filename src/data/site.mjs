@@ -10,7 +10,7 @@ export const profile = {
   github: 'https://github.com/one-person-lab',
 }
 
-/* 生态飞轮：不是把几个产品硬凑在一起，而是形成闭环 */
+/* 生态飞轮：不是把几个产品硬凑在一起，而是互相传动 */
 export const ecosystem = {
   flywheel: ['传播', '创造', '沉淀', '产品化', '再传播'],
   summary: 'Loop 帮你被看见，Forge 帮你做成事，BuildHub 帮你沉淀资产，产品帮你创造价值。',
@@ -101,7 +101,7 @@ export const articles = [
 export const skills = [
   {
     title: '把想法变成可用软件', en: 'IDEA → SHIPPED',
-    desc: '产品经理视角 + 全栈执行力，从需求到上线一个人闭环。',
+    desc: '产品经理视角 + 全栈执行力，从需求到上线全程一个人完成。',
     stat: { label: 'SHIPPED', value: '5 台机器' },
   },
   {

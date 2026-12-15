@@ -28,20 +28,22 @@ npm run preview  # 预览构建产物
 
 ## 内容维护
 
-改文案 / 增删产品卡 / 改文章列表，只动 `src/data/site.mjs`，不必碰组件。
-每个产品卡的 `demo` 字段决定卡片内嵌哪种可视化：`media` 内容流 / `product` 迭代流 / `career` 投递漏斗 / `build` 构建流水线 / `kb` 知识网络。
+改文案 / 增删产品卡 / 改文章列表，只动 `src/data/site.mjs`，不必碰组件。产品卡的 `icon`、`color`、`status` 字段决定卡片图标、色块与状态角标。
 
 ## 目录结构
 
 ```
 src/
-  data/site.mjs              # 内容数据层（唯一需要常改的文件）
-  layouts/Base.astro         # 页面骨架
+  data/site.mjs               # 内容数据层（唯一需要常改的文件）
+  layouts/Base.astro          # 页面骨架（导航、页脚、联系弹窗）
   components/
-    ProductCard.astro        # 产品卡（内嵌可视化 demo）
-    SkillsDemo.astro         # 可交互能力演示区
-  pages/index.astro          # 单页，5 Tab 切换
-  styles/global.css          # 设计 token 与动效
+    Icon.astro                # lucide 风格图标
+    TimelineCard.astro        # 关于页「地球Online」时间线卡片
+  pages/
+    index.astro               # 首页
+    about.astro               # 关于我
+    products.astro            # 产品列表（卡片内嵌可视化）
+  pages-hidden/articles.astro # 文章列表（暂未启用）
 ```
 
 ## 部署
