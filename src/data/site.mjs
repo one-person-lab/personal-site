@@ -29,7 +29,7 @@ export const products = [
   {
     id: '001', name: 'Loop', tag: '创作者增长平台',
     desc: '选题 → 创作 → 发布 → 数据 → 优化 → 下一轮选题。不是单纯的 AI 写作工具，是帮个人创作者接管整个内容增长流程。',
-    quote: '让每一次创作，都成为下一次增长。',
+    quote: '一个人的内容流水线',
     detail: '生态的飞轮从这里转起来：内容带来用户与需求，流向下游每一个产品。',
     href: 'https://media.buildhub.cn',
     icon: 'loop', color: '#ffb5e8', status: '已上线',
@@ -51,51 +51,30 @@ export const products = [
     icon: 'forge', color: '#fff5b5', status: '已上线',
   },
   {
-    id: '004', name: '地球 Online', tag: '人生探索 APP',
-    desc: '把人生当成一场可以探索的游戏，目标、进度、成果都在这张地图上。',
+    id: '004', name: '醒醒老己 App', tag: '人生探索 App',
+    desc: '在地球 Online 探索人生，记录目标、进度和成果。Android 版已上架华为应用市场。',
     quote: '人生除了上班，还能怎么玩？',
     detail: '人生，不止一种玩法。',
-    href: '#',
-    icon: 'globe', color: '#b5ffce', status: '开发中',
+    href: 'https://appgallery.huawei.com/app/C119455943',
+    icon: 'globe', color: '#b5ffce', status: '已上线',
   },
   {
-    id: '005', name: '醒醒老己', tag: '挑战小程序',
-    desc: '给自己一个挑战 → 去做 → 留下结果。',
-    quote: '别只想，去试试。',
+    id: '005', name: '醒醒小程序', tag: '21 天挑战',
+    desc: '在微信搜索「醒醒」，开始 21 天挑战。',
+    quote: '通过小行动，成为你想成为的人',
     detail: '想做的事，去做一次。',
-    href: '#',
     icon: 'alarm', color: '#e9d5ff', status: '已上线',
   },
   {
-    id: '006', name: '今晚整花活', tag: '娱乐小程序',
-    desc: '给今晚找点不一样的乐子，随开随玩。',
+    id: '006', name: '今晚整花活', tag: '聚会玩法',
+    desc: '一桌熟人，3 秒开局的聚会玩法。在微信搜索「今晚整花活」。',
     quote: '今晚，玩点不一样的。',
     detail: '不端着、不正经、想到就整。',
-    href: '#',
     icon: 'sparkles', color: '#fed7aa', status: '已上线',
   },
 ]
 
-export const articles = [
-  {
-    date: '2026-09-12', cat: '工程', catColor: '#b5ffce',
-    title: '为什么我把三个工作台拆成三个仓库',
-    excerpt: '关于边界、复用与心智负担。',
-    href: '#',
-  },
-  {
-    date: '2026-09-03', cat: '方法', catColor: '#fff5b5',
-    title: '知识库不该按 PARA 分',
-    excerpt: '加工程度与用途是两条轴。',
-    href: '#',
-  },
-  {
-    date: '2026-08-21', cat: '开源', catColor: '#ffb5e8',
-    title: '开源前必须过的三道门禁',
-    excerpt: '泄露校验、品牌残留、历史清洗。',
-    href: '#',
-  },
-]
+export const articles = []
 
 /* 首页第四区块：参考站是 Videos，我们的对应位是「能力」 */
 export const skills = [
@@ -116,13 +95,7 @@ export const skills = [
   },
 ]
 
-/* 友情链接跑马灯（占位，换成你自己的好友站点） */
-export const friends = [
-  { name: '友情链接位 01', href: '#' },
-  { name: '友情链接位 02', href: '#' },
-  { name: '友情链接位 03', href: '#' },
-  { name: '友情链接位 04', href: '#' },
-]
+export const friends = []
 
 export const about = {
   welcome: '醒醒老己 · Maken 的世界！',
